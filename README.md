@@ -1,8 +1,10 @@
 <h3 align="center">
 Hi, I'm Indra Brata
 <img src="https://em-content.zobj.net/source/noto-emoji-animations/344/waving-hand_1f44b.gif" width="15px"/>
-</h3
+</h3>
+
 Ordinary SWE who loves turn idea into code. For now, i'm part of [Zenius Education](https://www.zenius.net). Exploring about Software Engineering (Backend), System Programming, and Distributed System.
+
 > We reject: kings, presidents and voting.
 > We believe in: rough consensus and running code.
 > [_RFC 7282_](https://datatracker.ietf.org/doc/html/rfc7282)
